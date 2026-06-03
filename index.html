@@ -1,0 +1,644 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>服务交付</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="phone-shell" aria-label="服务交付">
+      <header class="hero">
+        <div class="status-bar" aria-hidden="true">
+          <span>9:41</span>
+          <span class="signal"><i></i><i></i><i></i><b></b></span>
+        </div>
+
+        <nav class="top-nav">
+          <button class="back-button" aria-label="返回">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 19 8 12l7-7" /></svg>
+          </button>
+          <h1>服务交付</h1>
+          <div class="capsule" aria-hidden="true">
+            <span></span><span></span><span></span><i></i>
+          </div>
+        </nav>
+
+        <section class="quick-grid" aria-label="快捷入口">
+          <button class="quick-tile active">
+            <span class="tile-icon headset"></span>
+            <strong>移动坐席</strong>
+          </button>
+          <button class="quick-tile">
+            <span class="tile-icon briefcase"></span>
+            <strong>上门服务</strong>
+          </button>
+          <button class="quick-tile">
+            <span class="tile-icon scan"></span>
+            <strong>设备扫码</strong>
+          </button>
+          <button class="quick-tile">
+            <span class="tile-icon invite"></span>
+            <strong>注册邀请</strong>
+          </button>
+        </section>
+      </header>
+
+      <section class="queue-tabs" aria-label="状态筛选">
+        <button class="tab active" data-filter="all">全部</button>
+        <button class="tab" data-filter="dispatch">待分派(2)</button>
+        <button class="tab" data-filter="accept">待受理(5)</button>
+        <button class="tab" data-filter="processing">处理中(4)</button>
+        <button class="tab" data-filter="finished">已完结</button>
+      </section>
+
+      <section class="view-switch" aria-label="类型筛选">
+        <button class="view-chip active" data-type="all">全部事项</button>
+        <button class="view-chip" data-type="workorder">工单</button>
+        <button class="view-chip" data-type="chat">会话</button>
+        <button class="filter-button" type="button">
+          <span>筛选</span>
+          <b class="filter-count is-hidden">0</b>
+        </button>
+      </section>
+
+      <section class="task-list" aria-label="事项列表">
+        <article class="task-card workorder-card" data-status="dispatch" data-type="workorder">
+          <header class="task-head">
+            <span class="source-icon doc"></span>
+            <div class="title-area">
+              <h2>深圳市南山政务服务中心</h2>
+              <span class="type-tag blue">工单 · 远程协助</span>
+            </div>
+            <time class="time-meta" datetime="2025-05-29">
+              <span>创建时间</span>
+              <strong>2025-05-29</strong>
+            </time>
+          </header>
+
+          <dl class="info-panel">
+            <div><dt>单号：</dt><dd>T2026052900186</dd></div>
+            <div><dt>联系人：</dt><dd>李明</dd></div>
+            <div><dt>产品：</dt><dd>终端检测响应EDR</dd></div>
+          </dl>
+
+          <footer class="card-actions single-action accept-only">
+            <button class="outline-btn dispatch-btn">去分派</button>
+            <button class="outline-btn accept-btn">去受理</button>
+          </footer>
+        </article>
+
+        <article class="task-card chat-card" data-status="dispatch" data-type="chat">
+          <header class="task-head">
+            <span class="source-icon chat"></span>
+            <div class="title-area">
+              <h2>广州城建职业学院</h2>
+              <span class="type-tag green">会话 · 产品使用咨询</span>
+            </div>
+            <time class="time-meta" datetime="2025-05-29T10:18:36">
+              <span>最后会话</span>
+              <strong>10:18:36</strong>
+            </time>
+          </header>
+
+          <dl class="info-panel chat-info">
+            <div><dt>产品：</dt><dd>下一代防火墙AF</dd></div>
+            <div><dt>联系人：</dt><dd>王琳</dd></div>
+          </dl>
+
+          <blockquote class="message-preview">老师您好，当前策略同步失败需要协助确认…</blockquote>
+
+          <footer class="card-actions single-action">
+            <span class="link-icon"></span>
+            <span class="empty-workorder-link">暂无关联工单</span>
+            <span class="workorder-placeholder"></span>
+            <button class="outline-btn dispatch-btn">去分派</button>
+            <button class="outline-btn accept-btn">去受理</button>
+          </footer>
+        </article>
+
+        <article class="task-card workorder-card" data-status="accept" data-type="workorder">
+          <header class="task-head">
+            <span class="source-icon doc"></span>
+            <div class="title-area">
+              <h2>华东交通大学信息中心</h2>
+              <span class="type-tag blue">工单 · 故障处理</span>
+            </div>
+            <time class="time-meta" datetime="2025-05-29">
+              <span>创建时间</span>
+              <strong>2025-05-29</strong>
+            </time>
+          </header>
+
+          <dl class="info-panel">
+            <div><dt>单号：</dt><dd>T2026052900231</dd></div>
+            <div><dt>联系人：</dt><dd>陈老师</dd></div>
+            <div><dt>产品：</dt><dd>安全感知管理平台SIP</dd></div>
+          </dl>
+
+          <footer class="card-actions single-action accept-only">
+            <button class="outline-btn accept-btn">去受理</button>
+          </footer>
+        </article>
+
+        <article class="task-card workorder-card" data-status="accept" data-type="workorder">
+          <header class="task-head">
+            <span class="source-icon doc"></span>
+            <div class="title-area">
+              <h2>苏州工业园区人民医院</h2>
+              <span class="type-tag blue">工单 · 巡检服务</span>
+            </div>
+            <time class="time-meta" datetime="2025-05-28">
+              <span>创建时间</span>
+              <strong>2025-05-28</strong>
+            </time>
+          </header>
+
+          <dl class="info-panel">
+            <div><dt>单号：</dt><dd>T2026052800764</dd></div>
+            <div><dt>联系人：</dt><dd>周凯</dd></div>
+            <div><dt>产品：</dt><dd>云安全访问服务SASE</dd></div>
+          </dl>
+
+          <footer class="card-actions single-action accept-only">
+            <button class="outline-btn accept-btn">去受理</button>
+          </footer>
+        </article>
+
+        <article class="task-card chat-card" data-status="accept" data-type="chat">
+          <header class="task-head">
+            <span class="source-icon chat"></span>
+            <div class="title-area">
+              <h2>成都高新区实验学校</h2>
+              <span class="type-tag green">会话 · 售后业务咨询</span>
+            </div>
+            <time class="time-meta" datetime="2025-05-28T16:42:09">
+              <span>最后会话</span>
+              <strong>16:42:09</strong>
+            </time>
+          </header>
+
+          <dl class="info-panel chat-info">
+            <div><dt>产品：</dt><dd>上网行为管理AC</dd></div>
+            <div><dt>联系人：</dt><dd>赵老师</dd></div>
+          </dl>
+
+          <blockquote class="message-preview">麻烦帮忙看一下认证页面无法正常跳转…</blockquote>
+
+          <footer class="card-actions single-action">
+            <span class="link-icon"></span>
+            <a href="#">T2026052800318</a>
+            <a href="#">T2026052800320</a>
+            <button class="outline-btn accept-btn">去受理</button>
+          </footer>
+        </article>
+
+        <article class="task-card workorder-card" data-status="accept" data-type="workorder">
+          <header class="task-head">
+            <span class="source-icon doc"></span>
+            <div class="title-area">
+              <h2>宁波智慧园区运营中心</h2>
+              <span class="type-tag blue">工单 · 配置变更</span>
+            </div>
+            <time class="time-meta" datetime="2025-05-28">
+              <span>创建时间</span>
+              <strong>2025-05-28</strong>
+            </time>
+          </header>
+
+          <dl class="info-panel">
+            <div><dt>单号：</dt><dd>T2026052800529</dd></div>
+            <div><dt>联系人：</dt><dd>刘洋</dd></div>
+            <div><dt>产品：</dt><dd>下一代防火墙AF</dd></div>
+          </dl>
+
+          <footer class="card-actions single-action accept-only">
+            <button class="outline-btn accept-btn">去受理</button>
+          </footer>
+        </article>
+
+        <article class="task-card chat-card" data-status="accept" data-type="chat">
+          <header class="task-head">
+            <span class="source-icon chat"></span>
+            <div class="title-area">
+              <h2>武汉金融科技有限公司</h2>
+              <span class="type-tag green">会话 · 故障咨询</span>
+            </div>
+            <time class="time-meta" datetime="2025-05-27T09:25:11">
+              <span>最后会话</span>
+              <strong>09:25:11</strong>
+            </time>
+          </header>
+
+          <dl class="info-panel chat-info">
+            <div><dt>产品：</dt><dd>零信任访问控制aTrust</dd></div>
+            <div><dt>联系人：</dt><dd>何静</dd></div>
+          </dl>
+
+          <blockquote class="message-preview">用户反馈客户端登录后资源列表为空…</blockquote>
+
+          <footer class="card-actions single-action">
+            <span class="link-icon"></span>
+            <span class="empty-workorder-link">暂无关联工单</span>
+            <span class="workorder-placeholder"></span>
+            <button class="outline-btn accept-btn">去受理</button>
+          </footer>
+        </article>
+
+        <article class="task-card workorder-card" data-status="processing" data-type="workorder">
+          <header class="task-head">
+            <span class="source-icon doc"></span>
+            <div class="title-area">
+              <h2>深信服产业教育中心</h2>
+              <span class="type-tag blue">工单 · 故障处理</span>
+            </div>
+            <time class="time-meta" datetime="2025-05-24">
+              <span>创建时间</span>
+              <strong>2025-05-24</strong>
+            </time>
+          </header>
+
+          <dl class="info-panel">
+            <div><dt>单号：</dt><dd>T2024022300415</dd></div>
+            <div><dt>联系人：</dt><dd>张三</dd></div>
+            <div><dt>产品：</dt><dd>下一代防火墙AF</dd></div>
+          </dl>
+
+          <div class="exception-row">
+            <span class="exception-label">异常指标：</span>
+            <span class="pill red">长尾问题</span>
+            <span class="pill orange">已催单</span>
+            <span class="pill red">已投诉</span>
+          </div>
+
+          <div class="assist-row">
+            <span class="avatar"></span>
+            <strong>18236982...</strong>
+            <span>正在协助客户处理中</span>
+          </div>
+
+          <footer class="card-actions work-actions">
+            <span class="link-icon"></span>
+            <button class="group-btn action-internal-group" data-groups="empty">内群</button>
+            <button class="group-btn action-external-group">外群</button>
+            <button class="outline-btn action-upgrade">服务升级</button>
+            <button class="outline-btn action-finish">服务完结</button>
+          </footer>
+        </article>
+
+        <article class="task-card chat-card" data-status="processing" data-type="chat">
+          <header class="task-head">
+            <span class="source-icon chat"></span>
+            <div class="title-area">
+              <h2>深信服产业教育中心</h2>
+              <span class="type-tag green">会话 · 售后业务咨询</span>
+            </div>
+            <time class="time-meta" datetime="2025-05-24T12:30:24">
+              <span>最后会话</span>
+              <strong>12:30:24</strong>
+            </time>
+          </header>
+
+          <dl class="info-panel chat-info">
+            <div><dt>产品：</dt><dd>下一代防火墙AF</dd></div>
+            <div><dt>联系人：</dt><dd>张三</dd></div>
+          </dl>
+
+          <blockquote class="message-preview">已收到，我将尽快抵达现场为您解决，您…</blockquote>
+
+          <div class="assist-row">
+            <span class="avatar"></span>
+            <strong>18236982...</strong>
+            <span>正在协助客户处理中</span>
+          </div>
+
+          <footer class="card-actions chat-actions">
+            <span class="link-icon"></span>
+            <a href="#">T2026829304928</a>
+            <a href="#">T2024022300415</a>
+            <button class="outline-btn action-external-group">进入会话</button>
+          </footer>
+        </article>
+
+        <article class="task-card chat-card" data-status="processing" data-type="chat">
+          <header class="task-head">
+            <span class="source-icon chat"></span>
+            <div class="title-area">
+              <h2>成都高新区实验学校</h2>
+              <span class="type-tag green">会话 · 产品配置咨询</span>
+            </div>
+            <time class="time-meta" datetime="2025-05-24T15:18:42">
+              <span>最后会话</span>
+              <strong>15:18:42</strong>
+            </time>
+          </header>
+
+          <dl class="info-panel chat-info">
+            <div><dt>产品：</dt><dd>上网行为管理AC</dd></div>
+            <div><dt>联系人：</dt><dd>赵老师</dd></div>
+          </dl>
+
+          <blockquote class="message-preview">请问认证策略调整后是否会影响现有用户？</blockquote>
+
+          <div class="assist-row">
+            <span class="avatar"></span>
+            <strong>18236982...</strong>
+            <span>正在协助客户处理中</span>
+          </div>
+
+          <footer class="card-actions chat-actions">
+            <span class="link-icon"></span>
+            <span class="empty-workorder-link">暂无关联工单</span>
+            <span class="workorder-placeholder"></span>
+            <button class="outline-btn action-external-group">进入会话</button>
+          </footer>
+        </article>
+
+        <article class="task-card workorder-card" data-status="processing" data-type="workorder">
+          <header class="task-head">
+            <span class="source-icon doc"></span>
+            <div class="title-area">
+              <h2>深信服产业教育中心</h2>
+              <span class="type-tag blue">工单 · 故障处理</span>
+            </div>
+            <time class="time-meta" datetime="2025-05-24">
+              <span>创建时间</span>
+              <strong>2025-05-24</strong>
+            </time>
+          </header>
+
+          <dl class="info-panel">
+            <div><dt>单号：</dt><dd>T2024022300415</dd></div>
+            <div><dt>联系人：</dt><dd>张三</dd></div>
+            <div><dt>产品：</dt><dd>下一代防火墙AF</dd></div>
+          </dl>
+
+          <div class="exception-row">
+            <span class="exception-label">异常指标：</span>
+            <span class="pill red">长尾问题</span>
+            <span class="pill orange">已催单</span>
+            <span class="pill red">已投诉</span>
+          </div>
+
+          <div class="assist-row">
+            <span class="avatar"></span>
+            <strong>18236982...</strong>
+            <span>正在协助客户处理中</span>
+          </div>
+
+          <footer class="card-actions work-actions">
+            <span class="link-icon"></span>
+            <button class="group-btn action-internal-group" data-groups="available">内群</button>
+            <button class="group-btn action-external-group">外群</button>
+            <button class="outline-btn action-upgrade">服务升级</button>
+            <button class="outline-btn action-finish">服务完结</button>
+          </footer>
+        </article>
+      </section>
+    </main>
+
+    <section class="filter-sheet is-hidden" aria-label="筛选条件">
+      <div class="filter-mask"></div>
+      <div class="filter-panel" role="dialog" aria-modal="true" aria-labelledby="filter-title">
+        <header class="filter-head">
+          <h2 id="filter-title">筛选条件</h2>
+          <button class="filter-close" type="button" aria-label="关闭筛选"></button>
+        </header>
+
+        <label class="filter-search">
+          <span>关键词</span>
+          <input class="filter-search-input" type="search" placeholder="请输入筛选条件" />
+        </label>
+
+        <section class="filter-group" aria-label="异常状态筛选">
+          <h3>异常状态筛选</h3>
+          <div class="filter-options">
+            <button class="filter-option" type="button" data-filter-group="issue" data-filter-value="受理超时">受理超时</button>
+            <button class="filter-option" type="button" data-filter-group="issue" data-filter-value="客户催单">客户催单</button>
+            <button class="filter-option" type="button" data-filter-group="issue" data-filter-value="客户投诉">客户投诉</button>
+            <button class="filter-option" type="button" data-filter-group="issue" data-filter-value="长尾问题">长尾问题</button>
+            <button class="filter-option" type="button" data-filter-group="issue" data-filter-value="暂无关联工单">暂无关联工单</button>
+          </div>
+        </section>
+
+        <section class="filter-group" aria-label="产品筛选">
+          <h3>产品</h3>
+          <div class="filter-options">
+            <button class="filter-option" type="button" data-filter-group="product" data-filter-value="下一代防火墙AF">下一代防火墙AF</button>
+            <button class="filter-option" type="button" data-filter-group="product" data-filter-value="上网行为管理AC">上网行为管理AC</button>
+            <button class="filter-option" type="button" data-filter-group="product" data-filter-value="安全感知管理平台SIP">安全感知管理平台SIP</button>
+            <button class="filter-option" type="button" data-filter-group="product" data-filter-value="云安全访问服务SASE">云安全访问服务SASE</button>
+            <button class="filter-option" type="button" data-filter-group="product" data-filter-value="终端检测响应EDR">终端检测响应EDR</button>
+          </div>
+        </section>
+
+        <footer class="filter-actions">
+          <button class="filter-reset" type="button">重置</button>
+          <button class="filter-confirm" type="button">确定</button>
+        </footer>
+      </div>
+    </section>
+
+    <section class="upgrade-screen is-hidden" aria-label="升级服务界面">
+      <div class="upgrade-status" aria-hidden="true">
+        <span>17:00</span>
+        <span class="device-icons">5G 84%</span>
+      </div>
+
+      <header class="upgrade-nav">
+        <button class="modal-back" aria-label="返回">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 19 8 12l7-7" /></svg>
+        </button>
+        <h2>升级服务</h2>
+        <div class="upgrade-capsule" aria-hidden="true">
+          <span></span><span></span><span></span><i></i>
+        </div>
+      </header>
+
+      <div class="upgrade-form">
+        <button class="form-row">
+          <span>产品线</span>
+          <strong>下一代防火墙AF</strong>
+          <i></i>
+        </button>
+        <button class="form-row">
+          <span>问题等级</span>
+          <strong>P3-对业务影响有限的排查或分析…</strong>
+          <i></i>
+        </button>
+        <label class="desc-field">
+          <span>问题描述</span>
+          <textarea maxlength="1000">测试多人协助</textarea>
+          <em>6/1000</em>
+        </label>
+      </div>
+
+      <button class="upgrade-confirm">确认升级</button>
+    </section>
+
+    <section class="finish-overlay is-hidden" aria-label="服务完结弹窗">
+      <div class="finish-dialog" role="dialog" aria-modal="true" aria-labelledby="finish-title">
+        <h2 id="finish-title">服务完结</h2>
+        <p>点击确定将有发送信息至客户联系人，最终的服务完结由客户确认后自动完结。如客户未确认七天后自动完结!</p>
+
+        <label class="finish-field detail-field">
+          <span><b>*</b>工单详情（此内容同步给客户）</span>
+          <textarea>测试多人协助</textarea>
+        </label>
+
+        <label class="finish-field">
+          <span>工单备注</span>
+          <input type="text" placeholder="请填写备注内容" />
+        </label>
+
+        <footer class="finish-actions">
+          <button class="dialog-cancel">取消</button>
+          <button class="dialog-confirm">确认</button>
+        </footer>
+      </div>
+    </section>
+
+    <section class="internal-group-sheet is-hidden" aria-label="内部群选择">
+      <div class="internal-sheet-mask"></div>
+      <div class="internal-sheet-panel">
+        <header>
+          <h2>请选择内部群</h2>
+          <button class="internal-sheet-close" aria-label="关闭"></button>
+        </header>
+
+        <div class="internal-sheet-body empty">
+          <p>暂无内部群</p>
+        </div>
+
+        <div class="internal-sheet-body list">
+          <button class="internal-group-item">
+            <span>
+              <strong>深信服产业教育中心内部协同群</strong>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="external-chat-screen is-hidden" aria-label="外部群会话界面">
+      <header class="external-chat-nav">
+        <button class="external-chat-back" aria-label="返回"></button>
+        <h2>深信服产业教育中心</h2>
+        <div class="external-chat-capsule" aria-hidden="true">
+          <span class="external-chat-dots"><i></i><i></i><i></i></span>
+          <span class="external-chat-divider"></span>
+          <span class="external-chat-target"><i></i></span>
+        </div>
+      </header>
+
+      <div class="external-group-toggle">
+        <button class="active">外部群</button>
+        <button>内部群</button>
+      </div>
+
+      <section class="external-chat-body">
+        <p class="external-history">无更多历史信息</p>
+        <p class="external-welcome">欢迎进入人工服务</p>
+
+        <article class="external-msg external-bot first">
+          <img class="external-avatar" src="./assets/bot-avatar.png" alt="">
+          <div>
+            <div class="external-name">imAdmin</div>
+            <div class="external-bubble">您好，您在 AI 咨询中的问题已同步至当前对话。<br>您可以继续补充问题，我们将协调对应工程师为您服务。</div>
+          </div>
+        </article>
+
+        <article class="external-msg external-user">
+          <img class="external-avatar" src="./assets/user-avatar.png" alt="">
+          <div>
+            <div class="external-name">张雨祺@深信服产业教育中心</div>
+            <div class="external-bubble user">你好?</div>
+          </div>
+        </article>
+
+        <article class="external-msg external-bot second">
+          <img class="external-avatar" src="./assets/bot-avatar.png" alt="">
+          <div>
+            <div class="external-name">imAdmin</div>
+            <div class="external-bubble">已为您安排工程师，预计将在30分钟<br>内与您联系，等待期间您可以使用AI<br>咨询，如有紧急问题，请联系服务商</div>
+          </div>
+        </article>
+
+        <div class="external-service-line">张雨祺@深信服云图（演示）合作伙伴科技有限公司<br>竭诚为您服务</div>
+      </section>
+
+      <footer class="external-chat-bottom">
+        <nav class="external-quick-actions">
+          <button>AI智能辅助</button>
+          <button>结束会话</button>
+          <button>智能录单</button>
+          <button>服务工单</button>
+          <button>联系客户</button>
+        </nav>
+        <div class="external-composer">
+          <button class="external-voice" aria-label="语音"></button>
+          <div class="external-input"></div>
+          <button class="external-plus" aria-label="添加"></button>
+        </div>
+      </footer>
+    </section>
+
+    <section class="service-detail-screen is-hidden" aria-label="服务详情页">
+      <header class="service-detail-nav">
+        <button class="service-detail-back" aria-label="返回"></button>
+        <h2>服务详情</h2>
+        <div class="service-detail-capsule" aria-hidden="true">
+          <span class="service-detail-dots"><i></i><i></i><i></i></span>
+          <span class="service-detail-divider"></span>
+          <span class="service-detail-target"><i></i></span>
+        </div>
+      </header>
+
+      <section class="service-detail-hero">
+        <div class="service-detail-title-row">
+          <h1 data-detail-title>深信服产业教育中心</h1>
+          <span>未定级</span>
+        </div>
+        <div class="service-detail-tab">服务动态</div>
+      </section>
+
+      <section class="service-detail-content">
+        <article class="detail-card">
+          <h3>服务信息</h3>
+          <dl class="detail-info-list">
+            <div><dt>服务编号</dt><dd data-detail-no>T2026052000794</dd></div>
+            <div><dt>创建时间</dt><dd data-detail-time>2026-05-20 15:56:05</dd></div>
+            <div><dt>客户联系人</dt><dd data-detail-contact>张雨祺</dd></div>
+            <div><dt>工单类型</dt><dd data-detail-type>故障处理</dd></div>
+            <div><dt>当前阶段</dt><dd data-detail-stage>处理中</dd></div>
+            <div><dt>所选产品</dt><dd><span data-detail-product>下一代防火墙AF</span><i></i></dd></div>
+          </dl>
+          <div class="detail-description">
+            <span>问题描述</span>
+            <strong>测试多人协助</strong>
+            <i></i>
+          </div>
+        </article>
+
+        <article class="detail-card progress-card">
+          <h3>处理进展</h3>
+          <div class="progress-item">
+            <span class="progress-dot"></span>
+            <time>2026-05-20 15:56:29</time>
+            <div class="progress-copy">
+              <strong>服务受理</strong>
+              <p>当前服务工单已由工程师张雨祺受理</p>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <footer class="service-detail-actions">
+        <button>服务操作</button>
+        <button>联系客户</button>
+      </footer>
+    </section>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
